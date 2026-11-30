@@ -1,4 +1,4 @@
-# Smallest Magic-State Distillation Protocols
+# Distilling magic states with a two-qubit stabilizer code
 
 Simulation code, data and figures for the 2-qubit ([[2,1,1]]) and 3-qubit
 ([[3,1,1]]) magic-state distillation (MSD) protocols. The repository covers:
