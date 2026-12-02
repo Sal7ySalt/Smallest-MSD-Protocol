@@ -11,7 +11,7 @@ Simulation code, data and figures for the 2-qubit ([[2,1,1]]) and 3-qubit
 
 ## Paper
 
-**arXiv link:** 
+**arXiv link:** https://arxiv.org/abs/2612.01970
 
 ## Quick start
 
